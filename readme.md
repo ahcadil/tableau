@@ -17,6 +17,10 @@ plan outdoor activity and helps policymakers time interventions.
 - Study weather effects (rainfall, wind, temperature)
 - Forecast daily PM2.5 with ML
 
+## Data Source 
+Abdur Rahman, Md; Das, Shabbo; Riya, Rokshana Akter; Fatin Nibbrash Nakib, Md.  (2026), “A District-Level CAMS Forecast–ERA5 Reanalysis PM-Based Air-Quality Index Proxy and Meteorological Dataset for Dhaka Division, Bangladesh (July 2015–December 2025)”, Mendeley Data, V1, doi: 10.17632/htz4fhttr4.1
+
+
 ## Author
 Ahnaf Hossain Chowdhury Adil
 BSc Statistics, University of Dhaka
